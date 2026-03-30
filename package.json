@@ -1,0 +1,49 @@
+{
+  "name": "gold-strategy",
+  "version": "1.0.0",
+  "description": "A memecoin with a balance sheet. Gold Strategy buys spot gold with fees, then graduates into a fully backed, redeemable NAV asset.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "anchor build && tsc",
+    "build:contract": "anchor build",
+    "build:ts": "tsc",
+    "test": "anchor test",
+    "test:contract": "anchor test --skip-local-validator",
+    "dev": "solana-test-validator",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "deploy:mainnet": "anchor deploy --provider.cluster mainnet-beta",
+    "start:treasurydash": "ts-node src/treasury-tracker.ts",
+    "clean": "anchor clean && rm -rf dist/ node_modules/",
+    "lint": "eslint src/ --ext .ts",
+    "format": "prettier --write 'src/**/*.ts'"
+  },
+  "keywords": [
+    "solana",
+    "memecoin",
+    "gold",
+    "nav",
+    "defi",
+    "blockchain",
+    "crypto",
+    "real-asset"
+  ],
+  "author": "Gold Strategy Community",
+  "license": "MIT",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@solana/spl-token": "^0.3.11",
+    "@solana/web3.js": "^1.97.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "ts-node": "^10.9.2"
+  }
+}

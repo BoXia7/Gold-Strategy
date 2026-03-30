@@ -1,0 +1,63 @@
+# Solana / Anchor
+.anchor/
+target/
+Cargo.lock
+*.so
+keyfile.json
+wallet.json
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.js
+*.d.ts
+!programs/**/*.rs
+!tests/**/*.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Treasury data
+treasury-data/
+snapshot-*.json
+latest-snapshot.json
+historical-report.json
+
+# Testing
+coverage/
+.nyc_output/
+
+# OS
+Thumbs.db
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Configuration (per-user)
+.solana/
+.config/
+
+# Gold Strategy specific
+*.gsh
+*.gold
+cache/
