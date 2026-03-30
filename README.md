@@ -1,5 +1,8 @@
 # Gold Strategy 🪙
 
+![image - 2026-03-30T185754 207](https://github.com/user-attachments/assets/94a070f8-db69-4db5-bf09-dcf59b328486)
+
+
 **A memecoin with a balance sheet. Gold Strategy buys spot gold with fees, then graduates into a fully backed, redeemable NAV asset.**
 
 > Yellow metal is the new crypto.
